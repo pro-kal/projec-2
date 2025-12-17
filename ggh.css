@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+header {
+    background: lightsalmon;
+    color: purple;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.7rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 0.9rem;
+    font-weight: 300;
+    display: block;
+}
+
+.profile {
+    display: flex;
+    padding: 25px 10px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 25px;
+    display: inline-block;
+}
+
+.bio {
+    flex: 1;
+    display: block;
+}
+
+.bio p {
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.skills {
+    background: lightcoral;
+    padding: 25px 10px;
+}
+
+.skills h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skill-item {
+    background: lightseagreen;
+    padding: 15px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.contact {
+    padding: 25px 10px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.contact h2 {
+    margin-bottom: 12px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+    display: block;
+}
+
+.form-group label {
+    display: inline-block;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #ccc;
+    display: block;
+    font-size: 0.9rem;
+}
+
+button {
+    background: lightseagreen;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+footer {
+    background: lightgray;
+    color: black;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .profile {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .profile-img {
+        margin: 0 0 12px 0;
+    }
+    
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}
